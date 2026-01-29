@@ -1,0 +1,15 @@
+{
+  "name": "id3tag-file-renamer",
+  "version": "1.0.0",
+  "description": "renames files to match id3tags",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "id3tag-file-renamer.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "node-id3": "^0.2.9"
+  }
+}
